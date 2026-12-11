@@ -11,6 +11,7 @@
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-black.svg)](#install)
 [![No API key](https://img.shields.io/badge/API%20key-not%20needed-black.svg)](#install)
 [![stdlib only](https://img.shields.io/badge/python-stdlib%20only-black.svg)](scripts)
+[![HOL scan](https://img.shields.io/badge/HOL%20scan-100%2F100-black.svg)](.github/workflows/hol-plugin-scanner.yml)
 
 </div>
 
