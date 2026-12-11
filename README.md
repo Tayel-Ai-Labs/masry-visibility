@@ -42,6 +42,8 @@ is missing, and what changed since last month.
 
 ## How it works
 
+<p align="center"><img src="docs/how-it-works.svg" alt="Flowchart: question pairs, ask Claude with web search, is the name in the answer, judge or mark missing, score and language gap, owner report in Egyptian Arabic" width="620"></p>
+
 1. **Questions come in pairs.** Each one is written twice, in Egyptian Arabic
    and in English, with the same meaning. The pair is what makes the language
    gap measurable: same question, two languages, compare.
