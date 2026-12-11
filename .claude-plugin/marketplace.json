@@ -1,0 +1,17 @@
+{
+  "name": "masry-visibility",
+  "description": "AI visibility for Egyptian businesses: does AI name you when customers ask in Egyptian Arabic?",
+  "owner": {
+    "name": "Tayel AI Labs",
+    "url": "https://github.com/Tayel-Ai-Labs"
+  },
+  "plugins": [
+    {
+      "name": "masry-visibility",
+      "source": "./",
+      "description": "Does AI recommend your Egyptian business when customers ask in Egyptian Arabic? Measured, compared with English, reported to the owner in Egyptian Arabic.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

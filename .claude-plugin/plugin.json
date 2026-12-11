@@ -1,0 +1,11 @@
+{
+  "name": "masry-visibility",
+  "version": "0.1.0",
+  "description": "Does AI recommend your Egyptian business when customers ask in Egyptian Arabic? Measures it, compares it with English, and writes the owner a monthly report in Egyptian Arabic.",
+  "author": { "name": "Tayel AI Labs", "url": "https://github.com/Tayel-Ai-Labs" },
+  "homepage": "https://github.com/Tayel-Ai-Labs/masry-visibility",
+  "repository": "https://github.com/Tayel-Ai-Labs/masry-visibility",
+  "license": "MIT",
+  "keywords": ["arabic", "egypt", "egyptian-arabic", "ai-visibility", "geo", "seo", "local-business", "claude-code"],
+  "skills": ["./skills/masry-visibility"]
+}

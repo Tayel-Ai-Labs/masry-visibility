@@ -1,0 +1,10 @@
+{
+  "slug": "{{slug}}",
+  "names": ["الاسم بالعربي", "English Name", "Franco spelling"],
+  "owned_urls": ["example.com", "facebook.com/yourpage", "instagram.com/yourpage", "maps.app.goo.gl/yourlisting"],
+  "competitors": {
+    "Competitor one": ["المنافس الأول", "Competitor 1"],
+    "Competitor two": ["المنافس التاني"]
+  },
+  "facts": "Prices, hours, branches and what you sell, as the owner states them, with the date. Used only to catch wrong facts in answers that name you; never sent with the questions."
+}
