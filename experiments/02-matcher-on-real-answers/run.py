@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """How many real Arabic mentions does a plain word-boundary matcher miss?
 
-  MASRY_VISIBILITY_HOME=examples python3 benchmarks/matcher_vs_seo_kingdom.py --business abou-tarek --date 2026-12-11
+  MASRY_VISIBILITY_HOME=experiments/01-control-abou-tarek python3 experiments/02-matcher-on-real-answers/run.py --business abou-tarek --date 2026-12-11
 
 Runs two matchers over every real answer of a run and counts which answers each
 one says mention the business:
@@ -14,7 +14,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import arabic  # noqa: E402
 from _common import load_business, read_jsonl, run_dir  # noqa: E402

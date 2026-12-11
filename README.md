@@ -19,7 +19,7 @@
 ## What the owner gets
 
 A monthly report in Egyptian Arabic. This one is real, from
-[the demo run](examples/businesses/abou-tarek/runs/2026-12-11/report.md), not edited:
+[experiment 01](experiments/01-control-abou-tarek/businesses/abou-tarek/runs/2026-12-11/report.md), not edited:
 
 <table><tr><td dir="rtl">
 
@@ -70,7 +70,12 @@ actually appears in Arabic text. `scripts/arabic.py` folds them:
 | <div dir="rtl">كَافِيه، كافيـــه</div> | diacritics, tatweel |
 | ABOU-TAREK, Abu Tarek | case, hyphens, transliteration |
 
-Every row is a [test](tests/test_arabic.py).
+Every row is a [test](tests/test_arabic.py). Measured on 33 hand-written forms, a plain
+matcher finds **12**; this one finds **33**, with no false alarms in either
+([experiment 03](experiments/03-matcher-on-arabic-variants)). On Claude's own
+answers both found every mention, because Claude writes names in standard form
+([experiment 02](experiments/02-matcher-on-real-answers)). The difference shows up
+in text written by people: reviews, posts, comments.
 
 ## Proven, not claimed
 
@@ -80,11 +85,13 @@ Every row is a [test](tests/test_arabic.py).
 | Demo run: 10 question pairs, 2 samples, Claude Sonnet + web search | **40 / 40 answers, 0 errors** |
 | Demo business recommended (buyer questions) | **8 / 8 Arabic, 8 / 8 English** |
 | Same 40 answers, judged by Claude Opus | 36 yes, 4 no (the 4 are "what are its hours?", correctly not a recommendation) |
+| Arabic name forms found, 33 hand-written cases | **33 / 33** (plain matcher: 12 / 33), 0 false alarms |
+| Mentions found in the 40 real answers | 40 / 40 (plain matcher: 40 / 40, no difference) |
 
 <sub>Demo business: Abou Tarek, the best-known koshary restaurant in Cairo. It is a
 public business and not a client. It was picked as a <b>control</b>: if the tool
 is honest, the most famous place in its category should score full marks. It did.
-Run 2026-12-11. Reproduce: see <a href="#run">Run</a> with <code>MASRY_VISIBILITY_HOME=examples</code>.</sub>
+Run 2026-12-11. Setup, raw data and the command to reproduce each row: <a href="experiments">experiments/</a>.</sub>
 
 ## Install
 

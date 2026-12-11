@@ -1,0 +1,41 @@
+{"category": "plain", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "أحسن كشري هو أبو طارق في وسط البلد", "expected": true}
+{"category": "plain", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "كافيه النخلة في سموحة هادي", "expected": true}
+{"category": "plain", "names": ["مخبز الهنا", "El Hana Bakery"], "text": "مخبز الهنا بيفتح بدري", "expected": true}
+{"category": "hamza", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "روح ابو طارق وجرب الكشري", "expected": true}
+{"category": "hamza", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "إبو طارق زحمة بالليل", "expected": true}
+{"category": "hamza", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "آبو طارق", "expected": true}
+{"category": "ta-marbuta", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "كافيه النخله في سموحة", "expected": true}
+{"category": "ta-marbuta", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "روح النخله", "expected": true}
+{"category": "alef-maqsura", "names": ["مقهى الهدى"], "text": "مقهي الهدي في المنشية", "expected": true}
+{"category": "alef-maqsura", "names": ["مقهي الهدي"], "text": "مقهى الهدى في المنشية", "expected": true}
+{"category": "diacritics", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "كَافِيه النَّخْلَة", "expected": true}
+{"category": "diacritics", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "أَبُو طَارِق", "expected": true}
+{"category": "tatweel", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "كافيـــه النخلة", "expected": true}
+{"category": "tatweel", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "أبـــو طارق", "expected": true}
+{"category": "prefix-waw", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "وأبو طارق قريب من التحرير", "expected": true}
+{"category": "prefix-waw", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "والنخلة أهدى", "expected": true}
+{"category": "prefix-ba", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "قارن بأبو طارق", "expected": true}
+{"category": "prefix-ba", "names": ["مخبز الهنا", "El Hana Bakery"], "text": "الفينو بمخبز الهنا أحسن", "expected": true}
+{"category": "prefix-fa", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "فأبو طارق أرخص", "expected": true}
+{"category": "prefix-ka", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "مفيش كالنخلة", "expected": true}
+{"category": "prefix-stack", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "وبأبو طارق كمان", "expected": true}
+{"category": "lam-al", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "روحت للنخلة امبارح", "expected": true}
+{"category": "lam-al", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "وللنخلة فرع تاني", "expected": true}
+{"category": "lam-al", "names": ["مخبز الهنا", "El Hana Bakery"], "text": "روح لمخبز الهنا", "expected": true}
+{"category": "quotes", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "غالبًا «أبو طارق» في وسط البلد", "expected": true}
+{"category": "quotes", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "جرب \"النخلة\".", "expected": true}
+{"category": "quotes", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "(أبو طارق)", "expected": true}
+{"category": "punctuation", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "أبو طارق، كشري التحرير، والسيد حنفي", "expected": true}
+{"category": "punctuation", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "النخلة؟ أيوه حلو", "expected": true}
+{"category": "latin-case", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "Try ABOU TAREK downtown", "expected": true}
+{"category": "latin-hyphen", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "Abou-Tarek is famous", "expected": true}
+{"category": "latin-plain", "names": ["مخبز الهنا", "El Hana Bakery"], "text": "El Hana Bakery opens early", "expected": true}
+{"category": "latin-possessive", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "Abou Tarek's koshary", "expected": true}
+{"category": "negative-longer-word", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "أبو طارقين مش موجود", "expected": false}
+{"category": "negative-longer-word", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "النخلات كتير في الشارع", "expected": false}
+{"category": "negative-other-business", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "كشري التحرير أحسن", "expected": false}
+{"category": "negative-other-business", "names": ["كافيه النخلة", "النخلة", "El Nakhla"], "text": "كافيه الوردة في سموحة", "expected": false}
+{"category": "negative-partial", "names": ["أبو طارق", "Abou Tarek", "Abu Tarek"], "text": "طارق بيحب الكشري", "expected": false}
+{"category": "negative-partial", "names": ["مخبز الهنا", "El Hana Bakery"], "text": "مخبز تاني جنب الهنا", "expected": false}
+{"category": "negative-latin", "names": ["Tarek"], "text": "Tareks Burger", "expected": false}
+{"category": "negative-inside-word", "names": ["الهنا"], "text": "الهناء والسعادة", "expected": false}
